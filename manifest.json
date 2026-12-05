@@ -1,0 +1,16 @@
+{
+	"id": "zdf",
+	"name": "ZDF Mediathek",
+	"version": "0.1.0",
+	"description": "Browse and watch the ZDF Mediathek on the TV",
+	"protocol": 2,
+	"features": ["dashboard", "screen", "playback"],
+	"permissions": ["network"],
+	"network": {
+		"domains": ["www.zdf.de", "api.zdf.de", "ngp.zdf.de", "*.akamaized.net", "*.akamaihd.net"]
+	},
+	"entryScreenId": "browse",
+	"icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 48 48\"><rect width=\"48\" height=\"48\" rx=\"10\" fill=\"#FA5A00\"/><path d=\"M12 16v16h6V24l8 8V16z\" fill=\"#FFFFFF\"/><path d=\"M30 16l8 8-8 8\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+	"primaryColor": "#fa5a00",
+	"secondaryColor": "#101010"
+}
