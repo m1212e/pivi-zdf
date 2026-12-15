@@ -48,10 +48,17 @@ function identityHeaders(token?: string): Record<string, string> {
 // A request as the signed-in user. A refused token means the session ended
 // (signed out elsewhere, expired): it is dropped so the app shows the sign-in
 // again instead of failing on every screen.
-async function asUser<T>(url: string): Promise<T> {
+async function asUser<T>(url: string, init: { method?: string; body?: unknown } = {}): Promise<T> {
 	if (!session) throw new Error('not signed in');
 	try {
-		return await apiJson<T>(url, { headers: identityHeaders(session.token) });
+		return await apiJson<T>(url, {
+			...(init.method ? { method: init.method } : {}),
+			headers: {
+				...identityHeaders(session.token),
+				...(init.body !== undefined ? { 'content-type': 'application/json' } : {})
+			},
+			...(init.body !== undefined ? { body: JSON.stringify(init.body) } : {})
+		});
 	} catch (err) {
 		if (err instanceof ApiError && err.status === 401) {
 			session = undefined;
@@ -172,4 +179,27 @@ export async function history(): Promise<Progress[]> {
 		`${USAGE}/user-histories/${encodeURIComponent(id)}/seamless-view-entries?profile=web&limit=100&includeNestedObjects=false`
 	);
 	return progressOf(answer.seamlessViewEntries);
+}
+
+/**
+ * Where a video was left, written to the account's playback history the way
+ * zdf.de's player does (PATCH playbackHistory/entries, positions in seconds),
+ * so "Weiterschauen" on every device has it.
+ */
+export async function savePosition(videoId: string, position: number, duration: number): Promise<void> {
+	const id = await userId();
+	if (!id) return;
+	await asUser(`${USAGE}/user-histories/${encodeURIComponent(id)}/playbackHistory/entries`, {
+		method: 'PATCH',
+		body: {
+			entries: [
+				{
+					externalId: videoId,
+					duration: Math.round(duration),
+					eventDate: new Date().toISOString(),
+					currentPosition: Math.max(0, Math.round(position))
+				}
+			]
+		}
+	});
 }

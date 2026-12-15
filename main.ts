@@ -13,7 +13,9 @@ import type { HomeCard } from '@pivi/sdk/dashboard';
 import type { HostIcon } from '@pivi/sdk/icons';
 import { hasStorage, readJson, storagePath, writeJson } from '@pivi/sdk/storage';
 import type { UiNode } from '@pivi/sdk/ui';
+import type { PlaybackProgress } from '@pivi/sdk/protocol';
 import * as account from './account';
+import { isWatched, ProgressStore, resumePosition } from './progress';
 import { messagesFor, type Messages } from './i18n';
 import { resolvePtmd } from './stream';
 import * as zdf from './zdf';
@@ -1050,7 +1052,54 @@ async function resolve(sessionId: string) {
 	}
 	if (!tile || !ptmd) throw new Error('This video is no longer available.');
 	if (tile.fskBlocked) throw new Error('Because of its age rating this video is only available after 10 pm.');
-	return resolvePtmd(ptmd, { title: tile.title, durationSeconds: tile.durationSeconds, live: tile.live });
+	const stream = await resolvePtmd(ptmd, { title: tile.title, durationSeconds: tile.durationSeconds, live: tile.live });
+	if (tile.live) return stream;
+	videoIds.set(sessionId, tile.id);
+	const startPosition = await startPositionFor(sessionId, tile.id, tile.durationSeconds ?? 0);
+	return startPosition === undefined ? stream : { ...stream, startPosition };
+}
+
+// --- watch progress -------------------------------------------------------------
+
+// Signed in, the account's playback history keeps where each video stopped,
+// shared with zdf.de and ZDF's apps; `played` covers this run until the
+// history has the write. Signed out, positions stay in /storage.
+const played = new ProgressStore();
+const stored = new ProgressStore('progress.json');
+// The video id the account's history knows a session's video by.
+const videoIds = new Map<string, string>();
+// The history gets a playing position about once a minute, not every report.
+const ACCOUNT_WRITE_INTERVAL_MS = 60_000;
+const lastAccountWrite = new Map<string, number>();
+
+async function startPositionFor(sessionId: string, videoId: string, durationSeconds: number): Promise<number | undefined> {
+	const local = (await played.get(sessionId)) ?? (account.isSignedIn() ? undefined : await stored.get(sessionId));
+	if (local) return local.watched ? undefined : resumePosition(local.position, local.duration || durationSeconds);
+	if (!account.isSignedIn()) return undefined;
+	const history = await withTimeout(account.history(), 8_000).catch(() => [] as account.Progress[]);
+	const entry = history.find((item) => item.videoId === videoId);
+	return entry ? resumePosition(entry.position, entry.duration || durationSeconds) : undefined;
+}
+
+async function onPlaybackProgress(report: PlaybackProgress) {
+	await played.record(report);
+	if (!account.isSignedIn()) {
+		await stored.record(report);
+		return;
+	}
+	const videoId = videoIds.get(report.sessionId);
+	if (!videoId) return;
+	const now = Date.now();
+	if (report.state === 'playing' && now - (lastAccountWrite.get(videoId) ?? 0) < ACCOUNT_WRITE_INTERVAL_MS) return;
+	lastAccountWrite.set(videoId, now);
+	const finished = report.state === 'ended' || isWatched(report.position, report.duration);
+	try {
+		await account.savePosition(videoId, finished ? report.duration : report.position, report.duration);
+	} catch (err) {
+		log('warn', `saving the position of ${videoId} failed: ${errorText(err)}`);
+		return;
+	}
+	if (report.state === 'stopped' || report.state === 'ended') void loadAccount();
 }
 
 // Shows read in order: the next episode of the season, then the first one of
@@ -1141,6 +1190,8 @@ const app = defineApp((context) => ({
 	},
 
 	resolveStream: ({ sessionId }) => resolve(sessionId),
+
+	onPlaybackProgress,
 
 	resolveNext: async ({ sessionId, context: show }) => {
 		if (!show) return {};

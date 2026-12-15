@@ -1,7 +1,7 @@
 {
 	"id": "zdf",
 	"name": "ZDF Mediathek",
-	"version": "0.2.0",
+	"version": "0.3.0",
 	"description": "ZDF Mediathek on the TV: live channels, shows and series, categories, search, and your Merkliste",
 	"protocol": 2,
 	"features": [

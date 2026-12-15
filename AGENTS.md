@@ -48,10 +48,16 @@ season picker and paging, playback with subtitles and the quality picker, autopl
 episode for series, and the optional account: Merkliste, continue watching (also as home
 cards with progress) and personal recommendations.
 
-Not implemented: writing to the account (bookmarking, saving progress; pivi does not report
-playback positions to apps), sign-language and audio-description variants as separate choices.
+Resume and progress: videos start where they were left (`startPosition`). Signed in, from the
+account's seamless-view history; `onPlaybackProgress` writes the position back with
+`PATCH usage-data/user-histories/{userId}/playbackHistory/entries`
+(`{entries: [{externalId: <video id>, duration, eventDate, currentPosition}]}`, seconds, as
+zdf.de's player does) at most once a minute while playing and on pause, stop and end. Signed
+out, positions stay in `/storage/progress.json` (`progress.ts`).
+
+Not implemented: bookmarking from the app, sign-language and audio-description variants as separate choices.
 Live channels and many ARD productions are geo-blocked outside Germany (HTTP 403).
-The sign-in, Merkliste and history paths were written from the website's code and checked
+The sign-in, Merkliste, history and progress paths were written from the website's code and checked
 against the live login endpoint, not yet with a real account.
 
 ## Commands
