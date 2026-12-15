@@ -1,6 +1,6 @@
 # ZDF Mediathek
 
-Browse and watch the ZDF Mediathek on the TV. An app for [pivi](https://github.com/m1212e/pivi).
+The ZDF Mediathek on the TV: live channels, shows and series, categories, search, and (signed in) your Merkliste. An app for [pivi](https://github.com/m1212e/pivi).
 
 ```sh
 bun install

@@ -1,0 +1,284 @@
+{
+ "heroModule": {
+  "items": {
+   "nodes": [
+    {
+     "__typename": "Video",
+     "id": "607dd5e3-e054-446a-b315-efac92aa7ae9",
+     "title": "ZDF Livestream",
+     "canonical": "zdf-live-beitrag-100",
+     "editorialDate": "2026-09-06T22:58:00.000000+00:00",
+     "currentMediaType": "LIVE",
+     "episodeInfo": {
+      "seasonNumber": null,
+      "episodeNumber": null
+     },
+     "smartCollection": null,
+     "contentOwner": {
+      "title": "ZDF"
+     },
+     "teaser": {
+      "description": "Die Sendungen des TV-Programms im Live-TV",
+      "imageWithoutLogo": {
+       "layouts": {
+        "dim768X432": "https://www.zdf.de/assets/2400-zdf-100~768x432?cb=1619595262367",
+        "original": "https://www.zdf.de/assets/2400-zdf-100~original?cb=1619595262367"
+       }
+      }
+     },
+     "availability": {
+      "fskBlocked": false
+     },
+     "scheduledMedia": null,
+     "currentMedia": {
+      "nodes": [
+       {
+        "ptmdTemplate": "/tmd/2/{playerId}/live/ptmd/247onAir-201",
+        "liveMediaType": "DEFAULT",
+        "tvService": "ZDF",
+        "start": "2026-09-20T02:39:27.000000+00:00",
+        "stop": "2026-12-31T22:59:59.000000+00:00",
+        "state": "onair"
+       }
+      ]
+     }
+    },
+    {
+     "__typename": "Video",
+     "id": "7bcf1ea5-cc72-441f-8c0d-8b2fa350bfcf",
+     "title": "ZDFneo Livestream",
+     "canonical": "zdfneo-live-beitrag-100",
+     "editorialDate": "2019-05-25T20:00:00.000000+00:00",
+     "currentMediaType": "LIVE",
+     "episodeInfo": {
+      "seasonNumber": null,
+      "episodeNumber": null
+     },
+     "smartCollection": null,
+     "contentOwner": {
+      "title": "ZDF"
+     },
+     "teaser": {
+      "description": "Die Sendungen des TV-Programms im Live-TV",
+      "imageWithoutLogo": {
+       "layouts": {
+        "dim768X432": "https://www.zdf.de/assets/2400-zdfneo-100~768x432?cb=1685544669210",
+        "original": "https://www.zdf.de/assets/2400-zdfneo-100~original?cb=1685544669210"
+       }
+      }
+     },
+     "availability": {
+      "fskBlocked": false
+     },
+     "scheduledMedia": null,
+     "currentMedia": {
+      "nodes": [
+       {
+        "ptmdTemplate": "/tmd/2/{playerId}/live/ptmd/247onAir-202",
+        "liveMediaType": "DEFAULT",
+        "tvService": "ZDFneo",
+        "start": "2026-12-14T04:40:37.000000+00:00",
+        "stop": "2026-12-15T22:40:00.000000+00:00",
+        "state": "onair"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "modules": {
+  "nodes": [
+   {
+    "__typename": "StaticHorizontalCluster",
+    "title": "ZDF Channels",
+    "items": {
+     "nodes": [
+      {
+       "__typename": "ZappingChannel"
+      },
+      {
+       "__typename": "ZappingChannel"
+      }
+     ]
+    }
+   },
+   {
+    "__typename": "StaticHorizontalCluster",
+    "title": "Weitere Livestreams - weltweit verfügbar",
+    "items": {
+     "nodes": [
+      {
+       "__typename": "Video",
+       "id": "b0f49aa9-f817-4aa7-982e-3c5288a5b70d",
+       "title": "ZDF heute Sendung vom 15. Dezember 2026",
+       "canonical": "heute-19-uhr-vom-15-dezember-2026-100",
+       "editorialDate": "2026-12-15T18:00:00.000000+00:00",
+       "currentMediaType": "NOVIDEO",
+       "episodeInfo": {
+        "seasonNumber": 2026,
+        "episodeNumber": 349
+       },
+       "smartCollection": {
+        "id": "163d80de-5a5f-4b51-a5ca-516e6c9acc8c",
+        "title": "heute 19:00 Uhr",
+        "canonical": "heute-19-uhr-102"
+       },
+       "contentOwner": {
+        "title": "ZDF"
+       },
+       "teaser": {
+        "description": "Die Nachrichten des Tages. Der relevante Überblick aus der Nachrichtenredaktion des ZDF mit Vertiefung und Einordnung zu den wichtigsten Ereignissen in Deutschland und der Welt.",
+        "imageWithoutLogo": {
+         "layouts": {
+          "dim768X432": "https://www.zdf.de/assets/sendungsasset-heute-logo-100~768x432?cb=1786266853661",
+          "original": "https://www.zdf.de/assets/sendungsasset-heute-logo-100~original?cb=1786266853661"
+         }
+        }
+       },
+       "availability": {
+        "fskBlocked": false
+       },
+       "scheduledMedia": {
+        "videoType": "LIVE",
+        "editorialStart": null,
+        "availableFrom": "2026-12-15T18:00:00.000000+00:00"
+       },
+       "currentMedia": {
+        "nodes": []
+       }
+      },
+      {
+       "__typename": "Video",
+       "id": "5f2125f8-d3d5-4957-94bc-0b6dd57926b8",
+       "title": "heute journal vom 15. Dezember 2026",
+       "canonical": "heute-journal-vom-15-dezember-2026-100",
+       "editorialDate": "2026-12-15T20:10:00.000000+00:00",
+       "currentMediaType": "NOVIDEO",
+       "episodeInfo": {
+        "seasonNumber": 2026,
+        "episodeNumber": 370
+       },
+       "smartCollection": {
+        "id": "p12_sendebereich_5989562",
+        "title": "heute journal",
+        "canonical": "heute-journal-104"
+       },
+       "contentOwner": {
+        "title": "ZDF"
+       },
+       "teaser": {
+        "description": "Informativ, hintergründig, analytisch: die Nachrichten des Tages aus Deutschland und der Welt. Mit Berichten, Reportagen und Interviews aus Politik, Gesellschaft und Kultur.",
+        "imageWithoutLogo": {
+         "layouts": {
+          "dim768X432": "https://epg-image.zdf.de/fotobase-webdelivery/images/273e5545-16e7-4ca3-898e-52fe9e06d964?layout=768x432",
+          "original": null
+         }
+        }
+       },
+       "availability": {
+        "fskBlocked": false
+       },
+       "scheduledMedia": {
+        "videoType": "LIVE",
+        "editorialStart": null,
+        "availableFrom": "2026-12-15T20:10:00.000000+00:00"
+       },
+       "currentMedia": {
+        "nodes": []
+       }
+      }
+     ]
+    }
+   },
+   {
+    "__typename": "StaticHorizontalCluster",
+    "title": "Sport-Livestreams",
+    "items": {
+     "nodes": [
+      {
+       "__typename": "Video",
+       "id": "896a6002-1d11-42be-a0c0-c295a844de2f",
+       "title": "Handball-EM: Frankreich - Schweden",
+       "canonical": "hauptrunde-frankreich-schweden-15-dezember-2026-livestream-100",
+       "editorialDate": "2026-12-15T16:55:00.000000+00:00",
+       "currentMediaType": "NOVIDEO",
+       "episodeInfo": {
+        "seasonNumber": 3,
+        "episodeNumber": 28
+       },
+       "smartCollection": {
+        "id": "537d01c2-3cfc-4283-9077-154c28b8fd2e",
+        "title": "Handball-EM der Frauen 2026",
+        "canonical": "handball-em-2026-frauen-highlights-live-livestream-100"
+       },
+       "contentOwner": {
+        "title": "ZDF"
+       },
+       "teaser": {
+        "description": "Verfolgen Sie hier das Spiel der Hauptrunde bei der Frauenhandball-EM zwischen Frankreich und Schweden aus Katowice/Polen! Es kommentiert Gari Paubandt. (Anwurf: 18:00 Uhr)",
+        "imageWithoutLogo": {
+         "layouts": {
+          "dim768X432": "https://www.zdf.de/assets/ehf-handball-em-der-frauen-spielpaarung-hauptrunde-frankreich-schweden-100~768x432?cb=1797249387929",
+          "original": "https://www.zdf.de/assets/ehf-handball-em-der-frauen-spielpaarung-hauptrunde-frankreich-schweden-100~original?cb=1797249387929"
+         }
+        }
+       },
+       "availability": {
+        "fskBlocked": false
+       },
+       "scheduledMedia": {
+        "videoType": "LIVE",
+        "editorialStart": null,
+        "availableFrom": "2026-12-15T16:45:00.000000+00:00"
+       },
+       "currentMedia": {
+        "nodes": []
+       }
+      },
+      {
+       "__typename": "Video",
+       "id": "05e42ff2-1478-480e-af00-40ed09aaa7a6",
+       "title": "Handball-EM: Ungarn - Norwegen",
+       "canonical": "hauptrunde-ungarn-norwegen-15-dezember-2026-livestream-100",
+       "editorialDate": "2026-12-15T19:00:00.000000+00:00",
+       "currentMediaType": "NOVIDEO",
+       "episodeInfo": {
+        "seasonNumber": 3,
+        "episodeNumber": 29
+       },
+       "smartCollection": {
+        "id": "537d01c2-3cfc-4283-9077-154c28b8fd2e",
+        "title": "Handball-EM der Frauen 2026",
+        "canonical": "handball-em-2026-frauen-highlights-live-livestream-100"
+       },
+       "contentOwner": {
+        "title": "ZDF"
+       },
+       "teaser": {
+        "description": "Verfolgen Sie hier das Spiel der Hauptrunde bei der Frauenhandball-EM zwischen Ungarn und Norwegen aus Cluj-Napoca! Es kommentiert Florian Obst. (Anwurf: 20:00 Uhr)",
+        "imageWithoutLogo": {
+         "layouts": {
+          "dim768X432": "https://www.zdf.de/assets/ehf-handball-em-der-frauen-spielpaarung-hauptrunde-ungarn-norwegen-100~768x432?cb=1797249242785",
+          "original": "https://www.zdf.de/assets/ehf-handball-em-der-frauen-spielpaarung-hauptrunde-ungarn-norwegen-100~original?cb=1797249242785"
+         }
+        }
+       },
+       "availability": {
+        "fskBlocked": false
+       },
+       "scheduledMedia": {
+        "videoType": "LIVE",
+        "editorialStart": null,
+        "availableFrom": "2026-12-15T18:45:00.000000+00:00"
+       },
+       "currentMedia": {
+        "nodes": []
+       }
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

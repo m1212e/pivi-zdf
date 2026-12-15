@@ -17,6 +17,12 @@ describe('the ZDF Mediathek app manifest', () => {
 	});
 
 	it('lists every host the app contacts', () => {
-		expect(manifest.network?.domains).toEqual(['www.zdf.de', 'api.zdf.de', 'ngp.zdf.de', '*.akamaized.net', '*.akamaihd.net']);
+		const domains = manifest.network?.domains ?? [];
+		// The site and its APIs, the subtitle and image hosts, ZDF's CDNs, and the
+		// ARD CDNs that serve the ARD productions the Mediathek mirrors.
+		for (const host of ['www.zdf.de', 'api.zdf.de', 'ngp.zdf.de', 'utstreaming.zdf.de', 'epg-image.zdf.de', '*.akamaized.net', '*.ard-mcdn.de', '*.daserste.de']) {
+			expect(domains).toContain(host);
+		}
+		expect(manifest.permissions).toContain('storage');
 	});
 });

@@ -1,0 +1,258 @@
+{
+ "id": "8c3f3656-ceff-48ed-a199-9e23c5a3d135",
+ "title": "ZDF zum Streamen Startseite",
+ "teaser": {
+  "description": ""
+ },
+ "heroModule": {
+  "__typename": "StaticContentCarousel",
+  "items": {
+   "nodes": [
+    {
+     "__typename": "DefaultWithSectionsSmartCollection",
+     "id": "db3e646e-ec6d-4aad-95be-0624b66d09be",
+     "title": "außendienst",
+     "canonical": "auslandsjournal-aussendienst-100",
+     "collectionType": "DEFAULT_WITH_SECTIONS",
+     "infoText": "Echte Challenges, fremde Kulturen, große Überraschungen: Im außendienst stürzen sich Reporter in unbekannte Lebenswelten und erfahren Erstaunliches über den Alltag der Menschen vor Ort.",
+     "contentOwner": {
+      "title": "ZDF"
+     },
+     "teaser": {
+      "description": "Echte Challenges, fremde Kulturen, große Überraschungen: Im \"außendienst\" stürzen sich Reporter in unbekannte Lebenswelten und erfahren Erstaunliches über den Alltag der Menschen vor Ort.",
+      "imageWithoutLogo": {
+       "layouts": {
+        "dim768X432": "https://www.zdf.de/assets/hero-auslandsjournal-aussendienst-100~768x432?cb=1796983793441",
+        "original": "https://www.zdf.de/assets/hero-auslandsjournal-aussendienst-100~original?cb=1796983793441"
+       }
+      }
+     },
+     "countSeasons": 1,
+     "countEpisodes": 2
+    },
+    {
+     "__typename": "SeasonSeriesSmartCollection",
+     "id": "6735b3d1-4792-413e-93c7-3f6427be6528",
+     "title": "The Forsytes - Familie verpflichtet",
+     "canonical": "the-forsytes-familie-verpflichtet-100",
+     "collectionType": "SEASON_SERIES",
+     "infoText": "London im Viktorianischen Zeitalter: Die traditionsreichen Forsytes genießen ein hohes Ansehen und treten als makellose Familie auf. Aber was passiert, wenn die perfekte Fassade Risse bekommt?",
+     "contentOwner": {
+      "title": "ZDF"
+     },
+     "teaser": {
+      "description": "Die Forsytes genießen als traditionsreiche Börsenmaklerfamilie ein hohes Ansehen. Doch als die vermeintlich makellose Familienfassade Risse bekommt, werden Geheimnisse um Intrigen und Macht offenbart.",
+      "imageWithoutLogo": {
+       "layouts": {
+        "dim768X432": "https://www.zdf.de/assets/hero-the-forsytes-100~768x432?cb=1784189688658",
+        "original": "https://www.zdf.de/assets/hero-the-forsytes-100~original?cb=1784189688658"
+       }
+      }
+     },
+     "countSeasons": 1,
+     "countEpisodes": 6
+    },
+    {
+     "__typename": "MovieSmartCollection",
+     "id": "1e9b8467-5ef9-4db8-aac7-314edfb21c7d-movie",
+     "title": "Nostalgie – macht der Hype uns glücklich?",
+     "canonical": "nostalgie--macht-der-hype-uns-gluecklich-movie-100",
+     "collectionType": "MOVIE",
+     "infoText": "Was macht dich nostalgisch? Leon Windscheid erkundet mit Horst Lichter, wann Nostalgie uns guttut – und was passiert, wenn wir an einer Vergangenheit festhalten, die es so nie gab.",
+     "contentOwner": {
+      "title": "ZDF"
+     },
+     "teaser": {
+      "description": "Was macht dich nostalgisch? Leon Windscheid erkundet mit Horst Lichter, wann Nostalgie uns guttut – und was passiert, wenn wir an einer Vergangenheit festhalten, die es so nie gab.",
+      "imageWithoutLogo": {
+       "layouts": {
+        "dim768X432": "https://www.zdf.de/assets/terra-xplore-nostalgie-hype-100~768x432?cb=1797326162189",
+        "original": "https://www.zdf.de/assets/terra-xplore-nostalgie-hype-100~original?cb=1797326162189"
+       }
+      }
+     },
+     "video": {
+      "id": "1e9b8467-5ef9-4db8-aac7-314edfb21c7d",
+      "canonical": "terra-xplore-nostalgie-hype-bares-fuer-deine-psyche-100",
+      "currentMedia": {
+       "nodes": [
+        {
+         "duration": 2610
+        }
+       ]
+      }
+     }
+    },
+    {
+     "__typename": "SeasonSeriesSmartCollection",
+     "id": "cc718d26-7c86-4e13-a563-034ef8dce939",
+     "title": "KRANK BERLIN",
+     "canonical": "krank-berlin-100",
+     "collectionType": "SEASON_SERIES",
+     "infoText": "Das Berliner Krankenhaus \"KRANK\" ist legendär: chaotisch, überfüllt, gnadenlos. Hier tritt Zanna Parker ihre neue Stelle an – als Leiterin der Notaufnahme. Ihre Mission: das Unmögliche möglich machen.",
+     "contentOwner": {
+      "title": "ZDF"
+     },
+     "teaser": {
+      "description": "Das Berliner Krankenhaus \"KRANK\" ist legendär: chaotisch, überfüllt, gnadenlos. Hier tritt Zanna Parker ihre neue Stelle an – als Leiterin der Notaufnahme. Ihre Mission: das Unmögliche möglich machen.",
+      "imageWithoutLogo": {
+       "layouts": {
+        "dim768X432": "https://www.zdf.de/assets/krank-berlin-hero-100~768x432?cb=1795616311081",
+        "original": "https://www.zdf.de/assets/krank-berlin-hero-100~original?cb=1795616311081"
+       }
+      }
+     },
+     "countSeasons": 1,
+     "countEpisodes": 8
+    }
+   ]
+  }
+ },
+ "modules": {
+  "nodes": [
+   {
+    "__typename": "StaticHorizontalCluster",
+    "id": "curated_collection#8c3f3656-ceff-48ed-a199-9e23c5a3d135#08f087dc-1bda-4929-9e26-a84a179c4005_61aa0ccf-882f-4d24-af6b-59620d2296b2",
+    "title": "Weihnachtsfilme und -serien",
+    "items": {
+     "nodes": [
+      {
+       "__typename": "CuratedCollection",
+       "id": "792bf960-02b8-4b93-b025-a69bfc919d29",
+       "title": "Weihnachtsfilme und -serien",
+       "canonical": "weihnachten-filme-serien-102",
+       "teaser": {
+        "imageWithoutLogo": {
+         "layouts": {
+          "dim768X432": "https://www.zdf.de/assets/hero-weihnachten-2026-100~768x432?cb=1795020570042",
+          "original": "https://www.zdf.de/assets/hero-weihnachten-2026-100~original?cb=1795020570042"
+         }
+        }
+       }
+      },
+      {
+       "__typename": "DynamicTeaser"
+      },
+      {
+       "__typename": "DynamicTeaser"
+      },
+      {
+       "__typename": "DynamicTeaser"
+      }
+     ]
+    }
+   },
+   {
+    "__typename": "DynamicHorizontalClusterList",
+    "id": "curated_collection#8c3f3656-ceff-48ed-a199-9e23c5a3d135#8c3f3656-ceff-48ed-a199-9e23c5a3d135_fda27c18-0095-41ff-b438-232dc95221ca",
+    "configuration": "dkdi",
+    "maxCluster": 1,
+    "maxTeaser": null
+   },
+   {
+    "__typename": "DynamicHorizontalClusterList",
+    "id": "curated_collection#8c3f3656-ceff-48ed-a199-9e23c5a3d135#8c3f3656-ceff-48ed-a199-9e23c5a3d135_e4bfa7cb-2c22-47b9-ac8a-bdd2dccbb631",
+    "configuration": "weiterschauen",
+    "maxCluster": null,
+    "maxTeaser": null
+   },
+   {
+    "__typename": "StaticHorizontalCluster",
+    "id": "curated_collection#8c3f3656-ceff-48ed-a199-9e23c5a3d135#c3bd5ea7-9a49-49af-9d8c-0e800d0b10ab_b5f43a19-4785-425d-9732-f1866999bda2",
+    "title": "Top-Serien zum Streamen",
+    "items": {
+     "nodes": [
+      {
+       "__typename": "SeasonSeriesSmartCollection",
+       "id": "cc718d26-7c86-4e13-a563-034ef8dce939",
+       "title": "KRANK BERLIN",
+       "canonical": "krank-berlin-100",
+       "collectionType": "SEASON_SERIES",
+       "infoText": "Das Berliner Krankenhaus \"KRANK\" ist legendär: chaotisch, überfüllt, gnadenlos. Hier tritt Zanna Parker ihre neue Stelle an – als Leiterin der Notaufnahme. Ihre Mission: das Unmögliche möglich machen.",
+       "contentOwner": {
+        "title": "ZDF"
+       },
+       "teaser": {
+        "description": "Unterbesetzt. Unterbezahlt. Überarbeitet: Die junge Ärztin Zanna übernimmt die Notaufnahme im Berliner \"KRANK\" und muss mit ihrem Team entgegen eines gnadenlosen Gesundheitsystems Leben retten.",
+        "imageWithoutLogo": {
+         "layouts": {
+          "dim768X432": "https://www.zdf.de/assets/krank-berlin-hero-100~768x432?cb=1795616311081",
+          "original": "https://www.zdf.de/assets/krank-berlin-hero-100~original?cb=1795616311081"
+         }
+        }
+       },
+       "countSeasons": 1,
+       "countEpisodes": 8
+      },
+      {
+       "__typename": "SeasonSeriesSmartCollection",
+       "id": "6f3296bc-62f8-4bf2-b028-85aa06f8f0d5",
+       "title": "Film Club",
+       "canonical": "film-club-100",
+       "collectionType": "SEASON_SERIES",
+       "infoText": "Ein Zusammenbruch wirft Evie aus der Bahn. Nur der Film Club mit ihrem besten Freund Noa gibt ihr Halt. Als er wegziehen muss, bleiben vier Wochen: Verbindet sie mehr als die Liebe zum Kino?",
+       "contentOwner": {
+        "title": "ZDF"
+       },
+       "teaser": {
+        "description": "Ein Zusammenbruch wirft Evie aus der Bahn. Nur der Film Club mit ihrem besten Freund Noa gibt ihr Halt. Als er wegziehen muss, bleiben vier Wochen: Verbindet sie mehr als die Liebe zum Kino?",
+        "imageWithoutLogo": {
+         "layouts": {
+          "dim768X432": "https://www.zdf.de/assets/hero-film-club-100~768x432?cb=1794405671505",
+          "original": "https://www.zdf.de/assets/hero-film-club-100~original?cb=1794405671505"
+         }
+        }
+       },
+       "countSeasons": 1,
+       "countEpisodes": 6
+      },
+      {
+       "__typename": "SeasonSeriesSmartCollection",
+       "id": "905961a2-ae60-45df-a65f-d7205911a5cf",
+       "title": "Der Herr der Ringe: Die Ringe der Macht",
+       "canonical": "der-herr-der-ringe-die-ringe-der-macht-100",
+       "collectionType": "SEASON_SERIES",
+       "infoText": "Vorgeschichte von \"Der kleine Hobbit\" und \"Der Herr der Ringe\": Im Zweiten Zeitalter von Mittelerde werden große Mächte geschmiedet, Königreiche steigen und fallen, Hoffnung hängt am seidenen Faden.",
+       "contentOwner": {
+        "title": "ZDF"
+       },
+       "teaser": {
+        "description": "Die finsteren Mächte sind wieder auf dem Vormarsch und bedrohen Mittelerde. Die Elbin Galadriel und die Helden des Zweiten Zeitalters müssen kämpfen, um das Erwachen der Dunkelheit aufzuhalten.",
+        "imageWithoutLogo": {
+         "layouts": {
+          "dim768X432": "https://www.zdf.de/assets/der-herr-der-ringe-hero-st1-100~768x432?cb=1761839608280",
+          "original": "https://www.zdf.de/assets/der-herr-der-ringe-hero-st1-100~original?cb=1761839608280"
+         }
+        }
+       },
+       "countSeasons": 2,
+       "countEpisodes": 16
+      },
+      {
+       "__typename": "SeasonSeriesSmartCollection",
+       "id": "4ecc2f0a-a1ba-4e60-840f-55f9f644aa0b",
+       "title": "Lissy, Tom und Ellen Lunies",
+       "canonical": "lissy-tom-und-ellen-lunies-100",
+       "collectionType": "SEASON_SERIES",
+       "infoText": "Eine Serie über die Intensität des Lebens angesichts der Unverschämtheit des Todes. Zart und brutal, absurd lustig und todtraurig, furchtbar bitter und wahnsinnig schön. Steht am Ende ein Wunder?",
+       "contentOwner": {
+        "title": "ZDF"
+       },
+       "teaser": {
+        "description": "Eine Geschichte über eine Familie, die keine mehr ist. Über die Intensität des Lebens im Angesicht des Todes. Zart und brutal, absurd lustig und todtraurig, furchtbar bitter und wahnsinnig schön.",
+        "imageWithoutLogo": {
+         "layouts": {
+          "dim768X432": "https://www.zdf.de/assets/hero-lissy-tom-und-ellen-lunies-100~768x432?cb=1797016813908",
+          "original": "https://www.zdf.de/assets/hero-lissy-tom-und-ellen-lunies-100~original?cb=1797016813908"
+         }
+        }
+       },
+       "countSeasons": 1,
+       "countEpisodes": 6
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

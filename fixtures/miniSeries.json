@@ -1,0 +1,169 @@
+{
+ "__typename": "MiniSeriesSmartCollection",
+ "id": "64e1a611-3c5a-489d-a201-bade548cc62c",
+ "title": "Tatort Syrien",
+ "canonical": "tatort-syrien-100",
+ "collectionType": "MINI_SERIES",
+ "infoText": "Syrien – die Diktatur vorbei, das Land befreit. Die Doku-Serie begleitet Menschen im Alltag. Wie haben sie den Sturz des Regimes erlebt? Was fürchten, was hoffen sie?",
+ "contentOwner": {
+  "title": "ZDF"
+ },
+ "teaser": {
+  "description": "Die Diktatur in Syrien vorbei – die Ungewissheit bleibt. Ein traumatisiertes Land im Aufbruch. Voller Hoffnungen und voller Sehnsucht nach Frieden und Freiheit.",
+  "imageWithoutLogo": {
+   "layouts": {
+    "dim768X432": "https://www.zdf.de/assets/hero-syrien-100~768x432?cb=1747034028357",
+    "original": "https://www.zdf.de/assets/hero-syrien-100~original?cb=1747034028357"
+   }
+  }
+ },
+ "countSeasons": 1,
+ "countEpisodes": 3,
+ "seasonList": {
+  "nodes": [
+   {
+    "number": 2025,
+    "title": "2025",
+    "countEpisodes": 3
+   }
+  ]
+ },
+ "seasons": {
+  "nodes": [
+   {
+    "number": 2025,
+    "episodes": {
+     "pageInfo": {
+      "hasNextPage": false,
+      "endCursor": "WyIwOTc3ZGZkODliIiwzLCI1NGRkMjg3OS1jODNmLTQ1NTItOTQ4MC0wMDgzMDMzODMwZjkiXQ=="
+     },
+     "nodes": [
+      {
+       "id": "c687002f-ea8c-49a6-826d-7b5b8f07fbd6",
+       "title": "Befreiung",
+       "canonical": "befreiung-film-von-mathias-marx-und-karl-alexander-weck-100",
+       "editorialDate": "2025-05-21T22:45:00.000000+00:00",
+       "currentMediaType": "EPISODE",
+       "episodeInfo": {
+        "seasonNumber": 2025,
+        "episodeNumber": 1
+       },
+       "smartCollection": {
+        "id": "64e1a611-3c5a-489d-a201-bade548cc62c",
+        "title": "Tatort Syrien",
+        "canonical": "tatort-syrien-100"
+       },
+       "contentOwner": {
+        "title": "ZDF"
+       },
+       "teaser": {
+        "description": "Die syrische Hauptstadt im Freudentaumel: Assad ist gestürzt. Die Geschichten der Überlebenden, Kämpfer, Rückkehrer und Mütter zeigen: Die Befreiung ist erst der Anfang ihrer Geschichte.",
+        "imageWithoutLogo": {
+         "layouts": {
+          "dim768X432": "https://www.zdf.de/assets/syrien-befreiung-102~768x432?cb=1747644310475",
+          "original": "https://www.zdf.de/assets/syrien-befreiung-102~original?cb=1747644310475"
+         }
+        }
+       },
+       "availability": {
+        "fskBlocked": false
+       },
+       "scheduledMedia": null,
+       "currentMedia": {
+        "nodes": [
+         {
+          "ptmdTemplate": "/tmd/2/{playerId}/vod/ptmd/mediathek/250522_0045_sendung_tat/2",
+          "duration": 1818,
+          "vodMediaType": "DEFAULT"
+         }
+        ]
+       }
+      },
+      {
+       "id": "f75e799d-91c8-451e-a115-985874af1c86",
+       "title": "Trauma",
+       "canonical": "trauma-film-von-mathias-marx-und-karl-alexander-weck-100",
+       "editorialDate": "2025-05-21T23:15:00.000000+00:00",
+       "currentMediaType": "EPISODE",
+       "episodeInfo": {
+        "seasonNumber": 2025,
+        "episodeNumber": 2
+       },
+       "smartCollection": {
+        "id": "64e1a611-3c5a-489d-a201-bade548cc62c",
+        "title": "Tatort Syrien",
+        "canonical": "tatort-syrien-100"
+       },
+       "contentOwner": {
+        "title": "ZDF"
+       },
+       "teaser": {
+        "description": "Verschleppung, Folter, Angst: Das Assad-Regime regierte mit äußerster Brutalität. Die Suche nach Opfern und Angehörigen geht weiter. Der Sturz des Regimes bringt für sie noch keine Gerechtigkeit.",
+        "imageWithoutLogo": {
+         "layouts": {
+          "dim768X432": "https://www.zdf.de/assets/syrien-trauma-100~768x432?cb=1747402747598",
+          "original": "https://www.zdf.de/assets/syrien-trauma-100~original?cb=1747402747598"
+         }
+        }
+       },
+       "availability": {
+        "fskBlocked": false
+       },
+       "scheduledMedia": null,
+       "currentMedia": {
+        "nodes": [
+         {
+          "ptmdTemplate": "/tmd/2/{playerId}/vod/ptmd/mediathek/250522_0115_sendung_tat/2",
+          "duration": 1804,
+          "vodMediaType": "DEFAULT"
+         }
+        ]
+       }
+      },
+      {
+       "id": "54dd2879-c83f-4552-9480-0083033830f9",
+       "title": "Zukunft",
+       "canonical": "zukunft-film-von-mathias-marx-und-karl-alexander-weck-100",
+       "editorialDate": "2025-05-21T23:45:00.000000+00:00",
+       "currentMediaType": "EPISODE",
+       "episodeInfo": {
+        "seasonNumber": 2025,
+        "episodeNumber": 3
+       },
+       "smartCollection": {
+        "id": "64e1a611-3c5a-489d-a201-bade548cc62c",
+        "title": "Tatort Syrien",
+        "canonical": "tatort-syrien-100"
+       },
+       "contentOwner": {
+        "title": "ZDF"
+       },
+       "teaser": {
+        "description": "Milizen, Trümmer und Misstrauen. Die Herausforderungen für Übergangspräsident Ahmad Al-Scharaa sind immens. Kann er Syrien bieten, was es braucht? Kann er das gespaltene Land zusammenführen?",
+        "imageWithoutLogo": {
+         "layouts": {
+          "dim768X432": "https://www.zdf.de/assets/syrien-zukunft-100~768x432?cb=1747643966840",
+          "original": "https://www.zdf.de/assets/syrien-zukunft-100~original?cb=1747643966840"
+         }
+        }
+       },
+       "availability": {
+        "fskBlocked": false
+       },
+       "scheduledMedia": null,
+       "currentMedia": {
+        "nodes": [
+         {
+          "ptmdTemplate": "/tmd/2/{playerId}/vod/ptmd/mediathek/250522_0145_sendung_tat/2",
+          "duration": 1856,
+          "vodMediaType": "DEFAULT"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

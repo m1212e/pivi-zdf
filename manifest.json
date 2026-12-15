@@ -1,13 +1,37 @@
 {
 	"id": "zdf",
 	"name": "ZDF Mediathek",
-	"version": "0.1.0",
-	"description": "Browse and watch the ZDF Mediathek on the TV",
+	"version": "0.2.0",
+	"description": "ZDF Mediathek on the TV: live channels, shows and series, categories, search, and your Merkliste",
 	"protocol": 2,
-	"features": ["dashboard", "screen", "playback"],
-	"permissions": ["network"],
+	"features": [
+		"dashboard",
+		"screen",
+		"playback"
+	],
+	"permissions": [
+		"network",
+		"storage"
+	],
 	"network": {
-		"domains": ["www.zdf.de", "api.zdf.de", "ngp.zdf.de", "*.akamaized.net", "*.akamaihd.net"]
+		"domains": [
+			"www.zdf.de",
+			"api.zdf.de",
+			"ngp.zdf.de",
+			"epg-image.zdf.de",
+			"utstreaming.zdf.de",
+			"*.akamaized.net",
+			"*.akamaihd.net",
+			"*.ard-mcdn.de",
+			"*.daserste.de",
+			"api.ardmediathek.de",
+			"*.ndr.de",
+			"*.mdr.de",
+			"*.swr.de",
+			"*.br.de",
+			"*.tagesschau.de",
+			"*.ard.de"
+		]
 	},
 	"entryScreenId": "browse",
 	"icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 48 48\"><rect width=\"48\" height=\"48\" rx=\"10\" fill=\"#FA5A00\"/><path d=\"M12 16v16h6V24l8 8V16z\" fill=\"#FFFFFF\"/><path d=\"M30 16l8 8-8 8\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
